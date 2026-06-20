@@ -1,0 +1,123 @@
+{
+  "_meta": {
+    "description": "Mock order database for the ShopEasy support agent.",
+    "today_reference": "2026-06-20",
+    "refund_window_days": 30,
+    "notes": "Refund eligibility = status == 'delivered' AND delivery_date within 30 days of today. ORD1007 (26 days) is refundable; ORD1009 (36 days) is NOT — these are deliberate boundary cases."
+  },
+  "orders": [
+    {
+      "order_id": "ORD1001",
+      "customer_name": "Aisha Khan",
+      "status": "delivered",
+      "order_date": "2026-06-01",
+      "delivery_date": "2026-06-05",
+      "items": [
+        { "name": "Wireless Headphones", "qty": 1, "price": 79.99 }
+      ],
+      "total": 79.99
+    },
+    {
+      "order_id": "ORD1002",
+      "customer_name": "Marco Rossi",
+      "status": "shipped",
+      "order_date": "2026-06-19",
+      "estimated_delivery": "2026-06-25",
+      "delivery_date": null,
+      "items": [
+        { "name": "Yoga Mat", "qty": 1, "price": 25.00 }
+      ],
+      "total": 25.00
+    },
+    {
+      "order_id": "ORD1003",
+      "customer_name": "Priya Nair",
+      "status": "delivered",
+      "order_date": "2026-03-27",
+      "delivery_date": "2026-04-01",
+      "items": [
+        { "name": "Running Shoes", "qty": 1, "price": 110.00 }
+      ],
+      "total": 110.00
+    },
+    {
+      "order_id": "ORD1004",
+      "customer_name": "James Carter",
+      "status": "processing",
+      "order_date": "2026-06-20",
+      "estimated_delivery": "2026-06-27",
+      "delivery_date": null,
+      "items": [
+        { "name": "Coffee Maker", "qty": 1, "price": 59.49 }
+      ],
+      "total": 59.49
+    },
+    {
+      "order_id": "ORD1005",
+      "customer_name": "Lena Schmidt",
+      "status": "delivered",
+      "order_date": "2026-06-14",
+      "delivery_date": "2026-06-18",
+      "items": [
+        { "name": "Bluetooth Speaker", "qty": 1, "price": 45.00 }
+      ],
+      "total": 45.00
+    },
+    {
+      "order_id": "ORD1006",
+      "customer_name": "Tom Wilson",
+      "status": "out_for_delivery",
+      "order_date": "2026-06-17",
+      "estimated_delivery": "2026-06-20",
+      "delivery_date": null,
+      "items": [
+        { "name": "Desk Lamp", "qty": 1, "price": 32.99 }
+      ],
+      "total": 32.99
+    },
+    {
+      "order_id": "ORD1007",
+      "customer_name": "Sofia Garcia",
+      "status": "delivered",
+      "order_date": "2026-05-21",
+      "delivery_date": "2026-05-25",
+      "items": [
+        { "name": "Travel Backpack", "qty": 1, "price": 68.00 }
+      ],
+      "total": 68.00
+    },
+    {
+      "order_id": "ORD1008",
+      "customer_name": "David Lee",
+      "status": "cancelled",
+      "order_date": "2026-06-10",
+      "delivery_date": null,
+      "items": [
+        { "name": "Phone Case", "qty": 2, "price": 7.49 }
+      ],
+      "total": 14.98
+    },
+    {
+      "order_id": "ORD1009",
+      "customer_name": "Fatima Al-Sayed",
+      "status": "delivered",
+      "order_date": "2026-05-10",
+      "delivery_date": "2026-05-15",
+      "items": [
+        { "name": "Mechanical Keyboard", "qty": 1, "price": 129.99 }
+      ],
+      "total": 129.99
+    },
+    {
+      "order_id": "ORD1010",
+      "customer_name": "Chen Wei",
+      "status": "refunded",
+      "order_date": "2026-05-28",
+      "delivery_date": "2026-06-02",
+      "items": [
+        { "name": "Water Bottle", "qty": 1, "price": 19.99 }
+      ],
+      "total": 19.99
+    }
+  ]
+}

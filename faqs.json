@@ -1,0 +1,98 @@
+{
+  "_meta": {
+    "description": "FAQ knowledge base for the ShopEasy support agent. Intended for embedding-based semantic search, not keyword match.",
+    "categories": ["returns", "shipping", "payment"]
+  },
+  "faqs": [
+    {
+      "id": "FAQ01",
+      "category": "returns",
+      "question": "What is your return policy?",
+      "answer": "You can return most items within 30 days of delivery for a full refund, as long as they are in original condition with packaging. Some final-sale items are excluded."
+    },
+    {
+      "id": "FAQ02",
+      "category": "returns",
+      "question": "How do I start a return?",
+      "answer": "Go to 'My Orders', select the item, and choose 'Return'. We'll email you a prepaid label. You can also ask a support agent to start the return for you."
+    },
+    {
+      "id": "FAQ03",
+      "category": "returns",
+      "question": "How long do refunds take to process?",
+      "answer": "Once approved, refunds are issued to your original payment method within 5-7 business days. Bank processing times may add a day or two."
+    },
+    {
+      "id": "FAQ04",
+      "category": "returns",
+      "question": "Can I return a sale or clearance item?",
+      "answer": "Items marked 'Final Sale' or 'Clearance' cannot be returned or refunded unless they arrive damaged or defective."
+    },
+    {
+      "id": "FAQ05",
+      "category": "returns",
+      "question": "Do I have to pay for return shipping?",
+      "answer": "Return shipping is free if the item is defective, damaged, or incorrect. For change-of-mind returns, a flat $4.99 return-label fee is deducted from your refund."
+    },
+    {
+      "id": "FAQ06",
+      "category": "shipping",
+      "question": "How long does shipping take?",
+      "answer": "Standard shipping takes 3-5 business days. Express shipping is 1-2 business days. Delivery times may be longer for remote areas."
+    },
+    {
+      "id": "FAQ07",
+      "category": "shipping",
+      "question": "Do you ship internationally?",
+      "answer": "Yes, we ship to select countries. International orders may incur customs duties and additional shipping fees calculated at checkout."
+    },
+    {
+      "id": "FAQ08",
+      "category": "shipping",
+      "question": "How much does shipping cost?",
+      "answer": "Shipping is free on orders over $50. For orders under $50, a flat rate of $4.99 applies for standard delivery."
+    },
+    {
+      "id": "FAQ09",
+      "category": "shipping",
+      "question": "How can I track my order?",
+      "answer": "A tracking link is sent to your email once your order ships. You can also ask our support agent for the current status using your order ID."
+    },
+    {
+      "id": "FAQ10",
+      "category": "shipping",
+      "question": "Can I change my shipping address after placing an order?",
+      "answer": "You can change the shipping address only while the order is still in 'processing'. Once it has shipped, the address cannot be changed."
+    },
+    {
+      "id": "FAQ11",
+      "category": "payment",
+      "question": "What payment methods do you accept?",
+      "answer": "We accept major credit and debit cards (Visa, Mastercard, Amex), PayPal, UPI, and popular digital wallets."
+    },
+    {
+      "id": "FAQ12",
+      "category": "payment",
+      "question": "Is my payment information secure?",
+      "answer": "Yes. All payments are processed over an encrypted, PCI-DSS compliant connection. We never store your full card details on our servers."
+    },
+    {
+      "id": "FAQ13",
+      "category": "payment",
+      "question": "Why was my payment declined?",
+      "answer": "Common reasons include insufficient funds, an incorrect card number or CVV, an expired card, or your bank flagging the transaction. Try another method or contact your bank."
+    },
+    {
+      "id": "FAQ14",
+      "category": "payment",
+      "question": "Can I split a payment across two methods?",
+      "answer": "Currently each order must be paid with a single payment method. Split payments across multiple cards or wallets are not supported."
+    },
+    {
+      "id": "FAQ15",
+      "category": "payment",
+      "question": "Do you offer cash on delivery?",
+      "answer": "Cash on delivery (COD) is available in select regions for orders under $150. The COD option appears at checkout if your address is eligible."
+    }
+  ]
+}
